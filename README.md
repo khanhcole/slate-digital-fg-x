@@ -123,3 +123,4 @@ An internet connection is needed for license activation. After activation, norma
 Slate Digital Fg X is a product of Slate Digital. Windows, VST and VST3 are trademarks of their respective owners. Feature sets and file paths may change between plugin releases, so check the vendor documentation for your installed version.
 
 <!-- m:83b36a369a -->
+
